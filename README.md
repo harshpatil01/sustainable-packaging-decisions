@@ -14,7 +14,7 @@ An interactive learning prototype that compares three ways a fictional small del
 
 ## Demo
 
-Not publicly published yet. Any Lovable preview link is temporary and is not a public demo. A link will be added here if the project is published.
+Live demo: [sustainable-packaging-explorer.lovable.app](https://sustainable-packaging-explorer.lovable.app). This is a learning prototype; all data, ratings and scores are synthetic and illustrative.
 
 ## What it demonstrates
 
