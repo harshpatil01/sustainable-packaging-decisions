@@ -53,7 +53,7 @@ export const STRATEGIES: Strategy[] = [
     summary: "Trial a few frequently used items that do not touch food, then review before expanding.",
     scope: "Carry-out bags, then cutlery on request",
     ratings: { cost: 4, functional: 4, foodContact: 5, staff: 4, acceptance: 4, envPriority: 3 },
-    rationale: "Avoids food-safety questions early; visible to customers; limited reach into the heaviest-priority items.",
+    rationale: "Small, reviewable first step that customers can see; limited reach into higher-priority items. Any changed food-contact packaging would still need appropriate supplier and food-safety review.",
   },
   {
     id: "cost",
