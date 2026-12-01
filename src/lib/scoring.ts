@@ -6,10 +6,10 @@ export type CriterionKey = "cost" | "functional" | "foodContact" | "staff" | "ac
 export const CRITERIA: { key: CriterionKey; label: string; help: string }[] = [
   { key: "cost", label: "Cost compatibility", help: "5 = little or no added unit cost (synthetic)" },
   { key: "functional", label: "Functional fit", help: "5 = performs like the current pack (synthetic)" },
-  { key: "foodContact", label: "Food-contact fit", help: "5 = low food-contact complexity (synthetic)" },
+  { key: "foodContact", label: "Food-contact fit", help: "Invented planning prompt; 5 = fewer food-contact questions to check. Not a food safety or compliance assessment." },
   { key: "staff", label: "Low staff effort", help: "5 = minimal change to staff routines (synthetic)" },
   { key: "acceptance", label: "Customer acceptance", help: "5 = expected to be well received (synthetic)" },
-  { key: "envPriority", label: "Environmental priority", help: "5 = higher illustrative priority; not an impact measurement" },
+  { key: "envPriority", label: "Environmental priority", help: "Invented planning priority; not a measured environmental outcome." },
 ];
 
 export type Weights = Record<CriterionKey, number>;
@@ -49,24 +49,24 @@ export interface Strategy {
 export const STRATEGIES: Strategy[] = [
   {
     id: "volume",
-    name: "High-volume, non-food-contact first",
-    summary: "Begin with large-volume items that do not touch food directly.",
+    name: "Narrow pilot",
+    summary: "Trial a few frequently used items that do not touch food, then review before expanding.",
     scope: "Carry-out bags, then cutlery on request",
     ratings: { cost: 4, functional: 4, foodContact: 5, staff: 4, acceptance: 4, envPriority: 3 },
     rationale: "Avoids food-safety questions early; visible to customers; limited reach into the heaviest-priority items.",
   },
   {
     id: "cost",
-    name: "Phase in cost-compatible options",
-    summary: "Switch only where the illustrative unit-cost difference is near zero.",
+    name: "Operationally ready items",
+    summary: "Change only items whose invented cost and handling differences look small enough to adopt now.",
     scope: "Cutlery, deli wrap, cups",
     ratings: { cost: 5, functional: 3, foodContact: 3, staff: 3, acceptance: 3, envPriority: 2 },
     rationale: "Protects margin; choices are driven by price rather than priority, so progress may be uneven.",
   },
   {
     id: "balanced",
-    name: "Balanced sustainability transition",
-    summary: "Staged plan across items, including harder food-contact packs, with staff preparation.",
+    name: "Broad staged rollout",
+    summary: "A multi-step plan covering most items, including food-contact packs, with trials and staff preparation between steps.",
     scope: "Bags and cups first, then clamshells and soup tubs after supplier trials",
     ratings: { cost: 2, functional: 3, foodContact: 3, staff: 2, acceptance: 4, envPriority: 5 },
     rationale: "Broadest reach; higher illustrative cost and staff effort; needs testing of food-contact packs.",
