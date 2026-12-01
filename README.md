@@ -89,4 +89,4 @@ src/
 
 ## Licence
 
-All rights reserved © 2026 Harsh Patil. The code is shared for portfolio review. Contact the author before reuse.
+Code released under the [MIT License](LICENSE) © 2026 Harsh Patil. The licence covers this rebuild's code and synthetic data only; it does not cover the original SRH Hamburg coursework or teaching case, which are not included.
