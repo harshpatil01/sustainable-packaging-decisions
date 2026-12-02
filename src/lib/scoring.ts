@@ -74,10 +74,9 @@ export const STRATEGIES: Strategy[] = [
 ];
 
 export const PRESETS: { id: string; label: string; weights: Weights }[] = [
-  { id: "equal", label: "Equal weights", weights: { cost: 1, functional: 1, foodContact: 1, staff: 1, acceptance: 1, envPriority: 1 } },
-  { id: "budget", label: "Budget-conscious owner", weights: { cost: 3, functional: 2, foodContact: 2, staff: 2, acceptance: 1, envPriority: 1 } },
-  { id: "ops", label: "Operations-first", weights: { cost: 1, functional: 3, foodContact: 3, staff: 3, acceptance: 1, envPriority: 1 } },
-  { id: "green", label: "Sustainability-led", weights: { cost: 1, functional: 1, foodContact: 2, staff: 1, acceptance: 2, envPriority: 3 } },
+  { id: "cost", label: "Cost-first", weights: { cost: 3, functional: 2, foodContact: 2, staff: 2, acceptance: 1, envPriority: 1 } },
+  { id: "balanced", label: "Balanced", weights: { cost: 1, functional: 1, foodContact: 1, staff: 1, acceptance: 1, envPriority: 1 } },
+  { id: "green", label: "Sustainability-first", weights: { cost: 1, functional: 1, foodContact: 2, staff: 1, acceptance: 2, envPriority: 3 } },
 ];
 
 /** Weighted average of 1-5 ratings, rescaled to 0-100. Returns 0 if all weights are zero. */
@@ -96,4 +95,45 @@ export function weightedScore(ratings: Record<CriterionKey, number>, weights: We
 
 export function annualCostDelta(item: PackItem): number {
   return item.volume * item.costDelta;
+}
+
+/** Maps an item's illustrative unit-cost difference to a 1-5 cost-compatibility rating. */
+export function costRating(costDelta: number): number {
+  if (costDelta <= 0) return 5;
+  if (costDelta <= 0.02) return 4;
+  if (costDelta <= 0.05) return 3;
+  if (costDelta <= 0.1) return 2;
+  return 1;
+}
+
+export function itemRatings(item: PackItem): Record<CriterionKey, number> {
+  return {
+    cost: costRating(item.costDelta),
+    functional: item.functional,
+    foodContact: item.foodContact,
+    staff: item.staff,
+    acceptance: item.acceptance,
+    envPriority: item.envPriority,
+  };
+}
+
+export function rankItems(weights: Weights) {
+  return ITEMS.map((item) => ({ item, score: weightedScore(itemRatings(item), weights), annual: annualCostDelta(item) }))
+    .sort((a, b) => b.score - a.score || a.annual - b.annual);
+}
+
+export function rankStrategies(weights: Weights) {
+  return STRATEGIES.map((s) => ({ s, score: weightedScore(s.ratings, weights) })).sort((a, b) => b.score - a.score);
+}
+
+/** Splits ranked items into three phases (2 items each) with a cumulative hypothetical annual cost difference. */
+export function buildPhases(weights: Weights) {
+  const ranked = rankItems(weights);
+  let cumulative = 0;
+  return [0, 1, 2].map((p) => {
+    const items = ranked.slice(p * 2, p * 2 + 2);
+    const phaseDelta = items.reduce((a, r) => a + r.annual, 0);
+    cumulative += phaseDelta;
+    return { phase: p + 1, items, phaseDelta, cumulative };
+  });
 }
