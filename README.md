@@ -27,7 +27,11 @@ Live demo: [sustainable-packaging-explorer.lovable.app](https://sustainable-pack
 - Overview of the fictional scenario and the reconstructed question
 - Table of six synthetic packaging items with current/alternative packs, invented volumes, illustrative unit-cost differences, and 1–5 ratings
 - Three neutrally framed approaches: **Narrow pilot**, **Operationally ready items**, **Broad staged rollout**, each with synthetic ratings
-- Stakeholder presets plus weight sliders (0–3) that re-rank the approaches live
+- Three priority presets (**Cost-first**, **Balanced**, **Sustainability-first**) plus weight sliders (0–3) that re-rank approaches and items live, with ▲/▼ rank changes vs. Balanced
+- "What wins under each lens": the top approach and top three items for each preset
+- Cost vs. fit chart: each item's weighted score against its hypothetical annual cost difference
+- Phased rollout: items ordered by current score into three phases (two items each), with per-phase and cumulative hypothetical annual cost difference
+- A one-line key takeaway that updates with the current weights
 - Formula, assumptions, limitations, provenance note and "What I learned" shown on the page
 - Responsive, keyboard-accessible layout with a skip link, labelled controls and a live-updating ranking
 
@@ -51,7 +55,7 @@ Each approach has a synthetic 1–5 rating on six criteria: cost compatibility, 
 score = ( Σ(weight × rating) / Σ(weight) − 1 ) / 4 × 100
 ```
 
-This is a weighted average rescaled to 0–100. Differences of less than about 10 points are within the noise of invented ratings and should not be read as meaningful. Scores do not show actual environmental impact, cost savings, customer adoption or decision outcomes.
+This is a weighted average rescaled to 0–100. Packaging items use the same formula; their cost rating is derived from the unit-cost difference (5 if it costs the same or less, falling to 1 above +€0.10 per unit). Differences of less than about 10 points are within the noise of invented ratings and should not be read as meaningful. Scores do not show actual environmental impact, cost savings, customer adoption or decision outcomes.
 
 ## How to run
 
