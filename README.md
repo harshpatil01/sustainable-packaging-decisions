@@ -1,12 +1,12 @@
-# Sustainable Packaging Decision Explorer
+# Sustainable Packaging Decisions: Zingerman's Delicatessen Case
 
-An interactive learning prototype that compares three ways a fictional small deli could phase in lower-impact packaging, using a transparent weighted-scoring model and fully synthetic data.
+Logistics case analysis of a speciality food retailer, explored here as a weighted decision model for phasing in lower-impact packaging. An interactive learning prototype that compares three approaches a fictional small deli could take, using a transparent weighted-scoring model and fully synthetic data.
 
-> **Synthetic data notice:** Every number, rating and score in this project is invented for illustration. Nothing here is a measured fact, a life-cycle result, a cost forecast, or a real recommendation. No real company is represented.
+> **Synthetic data notice:** Every number, rating and score in this project is invented for illustration. Nothing here is a measured fact, a life-cycle result, a cost forecast, or a real recommendation. The demo scenario (Harbor Deli) is fictional and does not represent any real company.
 
 ## Context
 
-- **Origin:** University Project, SRH Hamburg, course *Strategic Logistics Management*. The original coursework was a collaborative team project; I do not claim sole authorship of that analysis.
+- **Origin:** University Project, SRH Hamburg, course *Strategic Logistics Management*, on the Zingerman's Delicatessen case. The original coursework was a collaborative team project; I do not claim sole authorship of that analysis.
 - **This rebuild:** An independent interactive learning rebuild made in 2026, informed by the course project. It was created with Lovable and AI assistance.
 - **What is not included:** The original teaching case, course slides, case facts, quotations, the team's scores and the team's conclusions are not reproduced. The scenario ("Harbor Deli") and all data are fictional.
 
@@ -14,7 +14,7 @@ An interactive learning prototype that compares three ways a fictional small del
 
 ## Demo
 
-Live demo: [sustainable-packaging-explorer.lovable.app](https://sustainable-packaging-explorer.lovable.app). This is a learning prototype; all data, ratings and scores are synthetic and illustrative.
+Live demo: [sustainable-packaging-decisions.lovable.app](https://sustainable-packaging-decisions.lovable.app). Code: [github.com/harshpatil01/sustainable-packaging-decisions](https://github.com/harshpatil01/sustainable-packaging-decisions). This is a learning prototype; all data, ratings and scores are synthetic and illustrative.
 
 ## What it demonstrates
 

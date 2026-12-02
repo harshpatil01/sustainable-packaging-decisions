@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sustainable Packaging Decision Explorer" },
-      { name: "description", content: "Learning prototype: weighted decision analysis for a fictional deli packaging transition. Synthetic data." },
+      { title: "Sustainable Packaging Decisions: Zingerman's Delicatessen Case — interactive demo" },
+      { name: "description", content: "Learning prototype with synthetic data: a weighted decision model for phasing in lower-impact packaging at a fictional deli." },
       { name: "author", content: "Harsh Patil" },
-      { property: "og:title", content: "Sustainable Packaging Decision Explorer" },
+      { property: "og:title", content: "Sustainable Packaging Decisions: Zingerman's Delicatessen Case — interactive demo" },
       { property: "og:description", content: "Learning prototype with synthetic data." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

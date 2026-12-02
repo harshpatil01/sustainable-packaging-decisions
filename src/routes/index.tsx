@@ -13,9 +13,9 @@ import {
   type Weights,
 } from "@/lib/scoring";
 
-const TITLE = "Sustainable Packaging Decision Explorer — Learning Prototype";
+const TITLE = "Sustainable Packaging Decisions: Zingerman's Delicatessen Case — interactive demo";
 const DESC =
-  "Interactive weighted decision analysis for a fictional deli's packaging transition. Synthetic data; rebuilt in 2026 from an SRH Hamburg university project.";
+  "Logistics case analysis of a speciality food retailer, explored as a weighted decision model for phasing in lower-impact packaging. Learning prototype with synthetic data; independent 2026 rebuild of SRH Hamburg Strategic Logistics Management coursework.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -111,18 +111,25 @@ function Index() {
 
       <div className="border-b border-border bg-notice text-notice-foreground">
         <p className="mx-auto max-w-6xl px-6 py-2 text-sm">
-          <strong>Learning prototype</strong> · fictional scenario, synthetic data · independent 2026 rebuild of SRH Hamburg Strategic Logistics Management coursework · built with Lovable and AI assistance
+          <strong>Learning prototype</strong> · independent 2026 rebuild of SRH Hamburg Strategic Logistics Management
+          coursework on the Zingerman's Delicatessen case · fictional scenario (Harbor Deli), synthetic data · built
+          with Lovable and AI assistance
         </p>
       </div>
 
       <header className="mx-auto max-w-6xl px-6 pb-10 pt-14">
-        <p className="eyebrow">Portfolio demo · Decision analysis</p>
-        <h1 className="mt-3 max-w-3xl font-display text-4xl leading-tight md:text-6xl">
-          Sustainable Packaging Decision Explorer
+        <p className="eyebrow">University project · SRH Hamburg · Strategic Logistics Management</p>
+        <h1 className="mt-3 max-w-4xl font-display text-3xl leading-tight md:text-5xl">
+          Sustainable Packaging Decisions:
+          <br />
+          Zingerman's Delicatessen Case
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
-          Pick a priority lens and watch the rankings, cost trade-offs and rollout plan change: a transparent
-          weighted-scoring model for a small deli's packaging transition.
+          Logistics case analysis of a speciality food retailer, explored here as a weighted decision model for phasing
+          in lower-impact packaging.
+        </p>
+        <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
+          No case data, figures or conclusions from the original teaching case are reproduced.
         </p>
         <p className="mt-6 max-w-3xl rounded-lg border-l-4 border-primary bg-card p-4 text-base" aria-live="polite">
           <span className="eyebrow">Key takeaway</span><br />{takeaway}
@@ -381,9 +388,9 @@ function Index() {
           <h2 id="prov" className="section-title">Source and provenance</h2>
           <p className="mt-3 max-w-3xl text-sm text-muted-foreground">
             This is an independent 2026 interactive learning rebuild, informed by a collaborative team project in the
-            course Strategic Logistics Management at SRH Hamburg. The original coursework was completed as a team. This
-            demo uses a fictional deli (Harbor Deli) and invented data, ratings and scoring. The original course case
-            and its details, course materials, and the team's scores and conclusions are not reproduced.
+            course Strategic Logistics Management at SRH Hamburg on the Zingerman's Delicatessen case. The original
+            coursework was completed as a team. This demo uses a fictional deli (Harbor Deli) and invented data, ratings
+            and scoring. No case data, figures or conclusions from the original teaching case are reproduced.
           </p>
         </section>
       </main>
