@@ -22,6 +22,14 @@ Live demo: [sustainable-packaging-decisions.lovable.app](https://sustainable-pac
 - Spreadsheet-style data modeling with visible, simple calculations
 - Supply-chain sustainability concepts such as staged change and trade-offs between cost, operations and customers
 
+## Pilot budget
+
+**University Project (SRH Hamburg)** · Rebuilt as an interactive demo in 2026 with AI assistance.
+
+Choose an item and enter annual units, a price change in whole euro cents and an additional budget in whole euros. Download the assumptions and result as a text brief. The inputs stay in the tab and leave the case rankings unchanged.
+
+For positive price changes, divide the extra budget in cents by the unit increase, round down and cap at annual demand. With a flat or lower price, all units fit. For example, €500 covers 12,500 of 38,000 fictional bags at four extra cents each. This calculation excludes minimum orders, setup, shipping and suitability checks. It measures affordability only.
+
 ## Features
 
 - Overview of the fictional scenario and the reconstructed question

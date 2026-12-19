@@ -162,7 +162,9 @@
 }
 
 @layer base {
-  body { font-family: var(--font-sans); }
+  body {
+    font-family: var(--font-sans);
+  }
 }
 
 @utility eyebrow {
@@ -196,13 +198,105 @@
   padding: 0.35rem 0.85rem;
   font-size: 0.875rem;
   background: var(--color-card);
-  &:hover { border-color: var(--color-primary); }
-  &:focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; }
-  &[aria-pressed="true"] { background: var(--color-primary); color: var(--color-primary-foreground); border-color: var(--color-primary); }
+  &:hover {
+    border-color: var(--color-primary);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+  &[aria-pressed="true"] {
+    background: var(--color-primary);
+    color: var(--color-primary-foreground);
+    border-color: var(--color-primary);
+  }
 }
 @utility prose-list {
   list-style: disc;
   padding-left: 1.2rem;
   color: var(--color-muted-foreground);
-  & > li { margin-top: 0.4rem; }
+  & > li {
+    margin-top: 0.4rem;
+  }
+}
+
+:root {
+  --background: oklch(0.983 0.014 92);
+  --foreground: oklch(0.26 0.05 242);
+  --primary: oklch(0.32 0.066 241);
+  --muted-foreground: oklch(0.435 0.031 239);
+}
+.deli {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.6rem clamp(1.2rem, 4vw, 3rem);
+  background: oklch(0.912 0.056 217);
+  border-radius: 1.5rem;
+}
+.deli h1 {
+  font-size: clamp(2.6rem, 5.6vw, 4.9rem);
+  line-height: 1.01;
+  letter-spacing: -0.05em;
+  max-width: 15ch;
+  margin: 0.8rem 0 1rem;
+}
+.deli em {
+  color: oklch(0.455 0.145 34);
+}
+.pilot {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  padding: 1rem;
+  gap: 1.2rem;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 24px oklch(0.27 0.03 244 / 0.05);
+}
+.pilot > div:first-child {
+  padding: 0.75rem;
+  min-width: 0;
+}
+.pilot label {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  min-width: 0;
+}
+.pilot :is(select, input) {
+  display: block;
+  font-weight: 400;
+  background: var(--background);
+  padding: 0.66rem;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  font-size: 1rem;
+  width: 100%;
+  margin-top: 0.35rem;
+}
+.ticket {
+  background: var(--primary);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  align-content: center;
+  overflow-wrap: anywhere;
+}
+button:enabled,
+select {
+  cursor: pointer;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 850px) {
+  .pilot {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0.55rem;
+  }
+  .ticket {
+    padding: 1.1rem;
+  }
 }
