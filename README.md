@@ -1,4 +1,6 @@
-# Sustainable Packaging Decisions: Zingerman's Delicatessen Case
+# Sustainable Packaging
+
+**Packaging Strategy & Decision Analysis**
 
 Logistics case analysis of a speciality food retailer, explored here as a weighted decision model for phasing in lower-impact packaging. An interactive learning prototype that compares three approaches a fictional small deli could take, using a transparent weighted-scoring model and fully synthetic data.
 

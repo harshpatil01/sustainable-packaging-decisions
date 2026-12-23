@@ -15,7 +15,7 @@ import {
   type Weights,
 } from "@/lib/scoring";
 
-const TITLE = "Sustainable Packaging Decisions: Zingerman's Delicatessen Case — interactive demo";
+const TITLE = "Sustainable Packaging · Packaging Strategy & Decision Analysis";
 const DESC =
   "Logistics case analysis of a speciality food retailer, explored as a weighted decision model for phasing in lower-impact packaging. Learning prototype with synthetic data; independent 2026 rebuild of SRH Hamburg Strategic Logistics Management coursework.";
 
@@ -24,7 +24,8 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
+      { name: "twitter:title", content: "Sustainable Packaging" },
+      { property: "og:title", content: "Sustainable Packaging" },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -186,8 +187,8 @@ function Index() {
       </a>
 
       <header className="mx-auto max-w-6xl px-5">
-        <nav className="flex items-center justify-between gap-3 py-5 text-sm">
-          <strong className="font-display text-xl">Harbor Deli</strong>
+        <nav className="flex flex-wrap items-center justify-between gap-3 py-5 text-sm">
+          <strong className="font-display text-lg leading-tight sm:text-xl">Sustainable Packaging</strong>
           <div className="flex gap-4">
             <a href="#compare">Priorities</a>
             <a href="#phases">Rollout</a>
