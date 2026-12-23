@@ -17,7 +17,7 @@ import {
 
 const TITLE = "Sustainable Packaging · Packaging Strategy & Decision Analysis";
 const DESC =
-  "Logistics case analysis of a speciality food retailer, explored as a weighted decision model for phasing in lower-impact packaging. Learning prototype with synthetic data; independent 2026 rebuild of SRH Hamburg Strategic Logistics Management coursework.";
+  "Logistics case analysis of a speciality food retailer, explored as a weighted decision model for phasing in lower-impact packaging. Learning prototype with synthetic data; independent 2026 rebuild of SRH University Strategic Logistics Management coursework.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -211,7 +211,7 @@ function Index() {
           <Deli />
         </div>
         <p className="my-4 text-xs text-muted-foreground">
-          University Project (SRH Hamburg) · Rebuilt as an interactive demo in 2026 with Lovable and
+          University Project (SRH University) · Rebuilt as an interactive demo in 2026 with Lovable and
           AI assistance · Fictional deli
         </p>
       </header>
@@ -617,7 +617,7 @@ function Index() {
           </h2>
           <p className="mt-3 max-w-3xl text-sm text-muted-foreground">
             This is an independent 2026 interactive learning rebuild, informed by a collaborative
-            team project in the course Strategic Logistics Management at SRH Hamburg on the
+            team project in the course Strategic Logistics Management at SRH University on the
             Zingerman's Delicatessen case. The original coursework was completed as a team. This
             demo uses a fictional deli (Harbor Deli) and invented data, ratings and scoring. No case
             data, figures or conclusions from the original teaching case are reproduced.

@@ -23,7 +23,7 @@ export function Pilot() {
     if (!plan) return;
     const brief = [
       "Harbor Deli | Packaging pilot",
-      "University Project (SRH Hamburg) · Illustrative assumptions",
+      "University Project (SRH University) · Illustrative assumptions",
       item.use + " — " + item.current + " to " + item.alternative,
       "Annual units: " + units,
       "Change per unit: " + money(parse(delta)),

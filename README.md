@@ -8,7 +8,7 @@ Logistics case analysis of a speciality food retailer, explored here as a weight
 
 ## Context
 
-- **Origin:** University Project, SRH Hamburg, course *Strategic Logistics Management*, on the Zingerman's Delicatessen case. The original coursework was a collaborative team project; I do not claim sole authorship of that analysis.
+- **Origin:** University Project, SRH University, course *Strategic Logistics Management*, on the Zingerman's Delicatessen case. The original coursework was a collaborative team project; I do not claim sole authorship of that analysis.
 - **This rebuild:** An independent interactive learning rebuild made in 2026, informed by the course project. It was created with Lovable and AI assistance.
 - **What is not included:** The original teaching case, course slides, case facts, quotations, the team's scores and the team's conclusions are not reproduced. The scenario ("Harbor Deli") and all data are fictional.
 
@@ -26,7 +26,7 @@ Live demo: [sustainable-packaging-decisions.lovable.app](https://sustainable-pac
 
 ## Pilot budget
 
-**University Project (SRH Hamburg)** · Rebuilt as an interactive demo in 2026 with AI assistance.
+**University Project (SRH University)** · Rebuilt as an interactive demo in 2026 with AI assistance.
 
 Choose an item and enter annual units, a price change in whole euro cents and an additional budget in whole euros. Download the assumptions and result as a text brief. The inputs stay in the tab and leave the case rankings unchanged.
 
@@ -103,4 +103,4 @@ src/
 
 ## Licence
 
-Code released under the [MIT License](LICENSE) © 2026 Harsh Patil. The licence covers this rebuild's code and synthetic data only; it does not cover the original SRH Hamburg coursework or teaching case, which are not included.
+Code released under the [MIT License](LICENSE) © 2026 Harsh Patil. The licence covers this rebuild's code and synthetic data only; it does not cover the original SRH University coursework or teaching case, which are not included.
