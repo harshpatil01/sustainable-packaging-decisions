@@ -1,5 +1,5 @@
 import { Pilot } from "@/components/Pilot";
-import { Deli } from "@/components/Deli";
+import { DecisionMatrix } from "@/components/DecisionMatrix";
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import {
@@ -208,7 +208,7 @@ function Index() {
               alternatives by cost, fit and staff effort.
             </p>
           </div>
-          <Deli />
+          <DecisionMatrix />
         </div>
         <p className="my-4 text-xs text-muted-foreground">
           University Project (SRH University) · Rebuilt as an interactive demo in 2026 with Lovable and

@@ -227,15 +227,18 @@
   --muted-foreground: oklch(0.435 0.031 239);
 }
 .deli {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.25fr);
+  gap: 2.2rem;
   align-items: center;
-  justify-content: space-between;
-  padding: 1.6rem clamp(1.2rem, 4vw, 3rem);
-  background: oklch(0.912 0.056 217);
-  border-radius: 1.5rem;
+  padding: 2rem clamp(1.2rem, 3vw, 2.4rem);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  box-shadow: 0 10px 24px oklch(0.27 0.03 244 / 0.05);
 }
 .deli h1 {
-  font-size: clamp(2.6rem, 5.6vw, 4.9rem);
+  font-size: clamp(2.4rem, 4.6vw, 4.2rem);
   line-height: 1.01;
   letter-spacing: -0.05em;
   max-width: 15ch;
@@ -298,5 +301,191 @@ nav a:hover {
   }
   .ticket {
     padding: 1.1rem;
+  }
+}
+
+/* Hero decision matrix. */
+.pk-matrix {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  background: white;
+  padding: 1rem 1.1rem 0.8rem;
+  font-size: 0.82rem;
+}
+.pk-matrix-head,
+.pk-matrix-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.pk-matrix-head p {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: oklch(0.455 0.145 34);
+}
+.pk-matrix-head h2 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+.pk-lenses {
+  display: flex;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--background);
+}
+.pk-lenses button {
+  position: relative;
+  overflow: hidden;
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.35rem;
+  font-weight: 600;
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+}
+.pk-lenses button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.pk-lenses button i {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: oklch(0.86 0.15 90);
+  transform-origin: left;
+  animation: pk-timer linear both;
+}
+@keyframes pk-timer {
+  from {
+    transform: scaleX(0);
+  }
+}
+.pk-matrix table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.7rem 0 0.5rem;
+}
+.pk-matrix th,
+.pk-matrix td {
+  padding: 0.38rem 0.3rem;
+  border-top: 1px solid oklch(0.93 0.015 80);
+  text-align: center;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.pk-matrix thead th {
+  border-top: 0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+}
+.pk-matrix thead small {
+  display: block;
+  font-weight: 500;
+  color: var(--foreground);
+}
+.pk-matrix thead th:first-child,
+.pk-matrix tbody th {
+  text-align: left;
+  font-weight: 600;
+}
+.pk-matrix tbody th span {
+  display: inline-block;
+  width: 1.1rem;
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+.pk-matrix tbody tr {
+  position: relative;
+  background: white;
+}
+.pk-matrix tbody tr.lead {
+  background: oklch(0.96 0.03 90);
+}
+.pk-cell {
+  display: inline-grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.45rem;
+  border-radius: 0.3rem;
+  font-weight: 600;
+  font-size: 0.76rem;
+  color: white;
+  background: var(--primary);
+}
+.pk-cell[data-r="1"] {
+  background: oklch(0.93 0.03 60);
+  color: var(--foreground);
+}
+.pk-cell[data-r="2"] {
+  background: oklch(0.84 0.05 230);
+  color: var(--foreground);
+}
+.pk-cell[data-r="3"] {
+  background: oklch(0.66 0.08 235);
+}
+.pk-cell[data-r="4"] {
+  background: oklch(0.47 0.08 238);
+}
+.pk-score {
+  min-width: 5.2rem;
+  text-align: left !important;
+}
+.pk-score b {
+  font-family: var(--font-display);
+  font-size: 1rem;
+}
+.pk-score span {
+  display: block;
+  height: 4px;
+  margin-top: 2px;
+  border-radius: 2px;
+  background: oklch(0.93 0.015 80);
+  overflow: hidden;
+}
+.pk-score i {
+  display: block;
+  height: 100%;
+  background: oklch(0.455 0.145 34);
+}
+.pk-matrix-foot {
+  font-size: 0.72rem;
+  color: var(--muted-foreground);
+}
+.pk-matrix-foot button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  padding: 0.2rem 0.5rem;
+  color: var(--foreground);
+}
+.pk-matrix-foot svg {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pk-cell {
+    transition: opacity 0.45s;
+  }
+  .pk-score i {
+    transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+@media (max-width: 900px) {
+  .deli {
+    grid-template-columns: 1fr;
+  }
+  .pk-matrix {
+    overflow-x: auto;
   }
 }
